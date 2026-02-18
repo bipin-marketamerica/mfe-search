@@ -1,0 +1,50 @@
+.response-description-feedback-container {
+  .response-description-feedback-icons {
+    display: inline-flex;
+    align-items: center;
+    column-gap: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+  }
+  .response-description-feedback-form {
+    form {
+      textarea.feedback-form-textarea {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        font-size: 14px;
+        resize: vertical;
+        margin-bottom: 10px;
+      }
+      button.feedback-submit-button {
+        background-color: #203f91;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 4px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+
+        &:hover {
+          background-color: #1b367c;
+        }
+      }
+    }
+  }
+  .feedback-submitted-container {
+    background-color: rgb(238, 239, 245);
+    padding: 10px;
+    border-radius: 8px;
+    .feedback-form-thanks {
+      font-size: 1rem;
+      text-align: left;
+    }
+    .feedback-form-review {
+      font-size: 0.875rem;
+      margin-bottom: 10px;
+      text-align: left;
+    }
+  }
+}

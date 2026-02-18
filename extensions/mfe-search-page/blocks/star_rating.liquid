@@ -1,0 +1,21 @@
+
+
+  <div
+    id="mfe-search-root"
+    data-page-type="{{ request.page_type }}"
+    data-search-term="{{ search.terms }}"
+    data-collection-handle="{{ collection.handle }}"
+  ></div>
+   {{ 'mfe-host.js' | asset_url | script_tag }}
+
+{% schema %}
+{
+  "name": "Star Rating",
+  "target": "section",
+  "settings": [
+    { "type": "product", "id": "product", "label": "product", "autofill": true },
+    { "type": "color", "id": "colour", "label": "Star Colour", "default": "#ff0000" }
+  ]
+}
+{% endschema %}
+

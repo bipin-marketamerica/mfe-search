@@ -1,0 +1,37 @@
+.mfe-alert {
+  padding: 15px 15px 15px 45px;
+  margin: 10px;
+  border: 1px solid transparent;
+  display: none;
+  position: fixed;
+  top: 10px;
+  left: 0;
+  width: calc(100% - 20px);
+  z-index: 99;
+
+  .mfe-close {
+    font-size: 14px;
+    font-weight: bold;
+    color: #000;
+    text-shadow: 0 1px #fff;
+    opacity: 0.2;
+    cursor: pointer;
+    text-transform: capitalize;
+    text-align: center;
+  }
+}
+
+.mfe-alert.mfe-visible {
+  display: grid;
+  grid-template-columns: 1fr 20px;
+  align-items: center;
+}
+
+.mfe-alert-danger {
+  background: #fbe8e1
+    url(https://images.marketamerica.com/images/site/unfranchise/close.svg)
+    no-repeat scroll 10px center;
+  background-size: 20px;
+  border-color: #c88678;
+  color: #a42a13;
+}

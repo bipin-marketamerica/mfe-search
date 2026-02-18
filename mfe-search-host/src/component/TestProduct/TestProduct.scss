@@ -1,0 +1,36 @@
+.test-product-button {
+  position: relative;
+  cursor: pointer;
+  display: inline-block;
+  font-family: "Roboto";
+  font-weight: 500;
+  min-height: 40px;
+  padding: 5px 15px;
+  text-align: center;
+  text-decoration: none;
+  -webkit-transition: all 0.2s ease 0s;
+  transition: all 0.2s ease 0s;
+  vertical-align: middle;
+  font-size: 16px;
+  line-height: 28px;
+  overflow: hidden;
+  color: #fff;
+  background-color: #2a2f4f;
+  border-radius: 40px;
+  border: none;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  flex-shrink: 1;
+}
+.test-product-image-container {
+  margin: 0 auto;
+  max-width: 400px;
+  position: relative;
+  min-height: 250px;
+  min-width: 250px;
+  cursor: pointer;
+}
+.test-product-container {
+  width: 400px;
+}
