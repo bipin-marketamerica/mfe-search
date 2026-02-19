@@ -61,7 +61,7 @@ const App: React.FC<AppProps> = ({ initialSearchTerms }) => {
         <p>This is an example product list</p>
         <TestProductList />
       </div>
-      {/* <SearchResultWrapper {...appConfig} /> */}
+      <SearchResultWrapper {...appConfig} />
     </div>
   );
 };

@@ -1,0 +1,17 @@
+  <div
+    id="mfe-search-store-root"
+    data-page-type="{{ request.page_type }}"
+    data-collection-handle="{{ collection.handle }}"
+  ></div>
+   {{ 'mfe-store-host.js' | asset_url | script_tag }}
+
+{% schema %}
+{
+  "name": "Search Store Listing",
+  "target": "section",
+  "settings": [
+    { "type": "product", "id": "product", "label": "product", "autofill": true },
+    { "type": "color", "id": "colour", "label": "Star Colour", "default": "#ff0000" }
+  ]
+}
+{% endschema %}

@@ -118,6 +118,9 @@ module.exports = (env, argv) => {
           },
         },
       }),
+      // new HtmlWebPackPlugin({
+      //   template: "./src/index.html",
+      // }),
       new ProvidePlugin({
         React: "./React",
         ReactDOM: "./ReactDOM",
